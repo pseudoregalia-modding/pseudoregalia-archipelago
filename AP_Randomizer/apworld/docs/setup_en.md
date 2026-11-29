@@ -84,6 +84,12 @@ Just ignore anything that is Steam Deck specific or that doesn't apply to you.
     4. Wait and follow the prompts until it has installed twice.
     5. You can go through this process twice if you are unsure,
        when you scroll down to vcrun2022 again, it should already be checked. It has installed correctly.
+       * If this install fails due to a different version of vcrun already installed follow these steps to reset it
+         1. open up the prefix in protontricks, select `Delete ALL DATA AND APPLICATIONS INSIDE THIS PROTON PREFIX`
+            * ***This may delete your vanilla saves***
+         2. In steam, verify integrity of your pseudoregalia install
+         3. Open protontricks *without launching the game*, install vcrun2022
+         4. Confirm it is installed properly and then finish the rest of the setup
 7. Launch in Game Mode which should open Pseudoregalia. Select a new file.
 8. Enter the connect info and select Start. You will need to edit your controls to include show keyboard.
 
